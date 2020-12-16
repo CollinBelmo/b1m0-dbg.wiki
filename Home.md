@@ -3,7 +3,7 @@ Welcome to the b1m0-dbg wiki!
 ### Commands:
 * Single step: `single_step` or `s`
 * Continue execution: `continue` or `c`
-* Breakpoint: `break *0xdeadbeef`
+* Breakpoint: `break *0xdeadbeef` (underdevelopment)
 * List breakpoints: `print_bp`
 * Trace Syscalls: `trace_sys`
 * Step to next syscalls: `next_syscall`
